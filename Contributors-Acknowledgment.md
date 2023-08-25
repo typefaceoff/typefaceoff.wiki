@@ -5,8 +5,8 @@ Thank you to all the contributors who have helped make this project a success! Y
 ## Contributors
 
 - [Connor Stevens](https://github.com/cste303)
-  - Contribution 1: Describe the specific contribution made by this contributor.
-  - Contribution 2: Describe another contribution made by this contributor.
+  - Contribution 1: Contributed to the code base by creating the adjustable line spacing and fixing the issue where multiple files could be uploaded.
+  - Contribution 2: Contributed to the project by initiating and contributing to various project issues and reviewing pull requests contributing to the project's overall quality. 
 
 - [Henry Wang](https://github.com/hwan513)
   - Contribution 1: Describe the specific contribution made by this contributor.
