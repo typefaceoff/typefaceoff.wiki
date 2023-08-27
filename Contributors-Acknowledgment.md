@@ -26,8 +26,8 @@ Thank you to all the contributors who have helped make this project a success! Y
   - Contribution 2: Describe another contribution made by this contributor.
 
 - [Trevor Po](https://github.com/tpo920)
-  - Contribution 1: Describe the specific contribution made by this contributor.
-  - Contribution 2: Describe another contribution made by this contributor.
+  - Contribution 1: Contributed to the code base by improving the drop areas for uploading font files and fixing bugs.
+  - Contribution 2: Contributed to the project by initiating and contributing to various project issues and reviewing pull requests contributing to the project's overall quality. 
 
 ## How to Contribute
 
