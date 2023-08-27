@@ -1,1 +1,1 @@
-Welcome to the typefaceoff wiki!
+Welcome to the Typefaceoff wiki!
