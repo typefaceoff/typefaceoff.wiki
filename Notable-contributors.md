@@ -26,8 +26,10 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 
 ### [Joao Madelino](https://github.com/joaomad247)
 
-- Describe the specific contribution made by this contributor.
-- Describe another contribution made by this contributor.
+- Contributed to the codebase by creating multiple components including the text placeholders and making the line height influence these components.
+- Refactored the way our CSS files are structured.
+- Contributed to the project by creating various issues and reviewing pull requests whenever needed. Also created both issue templates and pull request templates.
+
 
 ### [Trevor Po](https://github.com/tpo920)
 
