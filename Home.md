@@ -4,13 +4,11 @@ Welcome to the Typefaceoff wiki!
 
 ## Design
 
-Ideally, our designs start in Figma.
+Ideally, our designs start in Figma. At this stage, design decisions can be discussed before any code is written. Out-there ideas are not only accepted; they are encouraged.
 
-At this stage, design decisions can be discussed before any code is written. Out-there ideas are not only accepted; they are encouraged.
+[Our Figma design file is publicly viewable.](https://www.figma.com/file/PMOAYOiY26RvNnN5GvEG0a/Typefaceoff?type=design&node-id=32%3A33&mode=design&t=8B870jx5MtVUMC2g-1)
 
-Our Figma design file is publicly viewable. If you would like to contribute to the design of Typefaceoff, welcome! Please send through a message at [typefaceoff@gmail.com](mailto:typefaceoff@gmail.com) and we can grant you editing privileges.
-
-<a href="https://www.figma.com/file/PMOAYOiY26RvNnN5GvEG0a/Typefaceoff?type=design&node-id=32%3A33&mode=design&t=8B870jx5MtVUMC2g-1" style="font-size:80px">Big link to Figma design file.</a>
+If you would like to contribute to the design of Typefaceoff, welcome! Please send through a message at [typefaceoff@gmail.com](mailto:typefaceoff@gmail.com) and we can grant you editing privileges.
 
 ## Code
 
