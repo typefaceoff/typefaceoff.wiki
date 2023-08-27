@@ -18,7 +18,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Contributed to the documentation by creating the [contributing guidelines](https://github.com/typefaceoff/typefaceoff/blob/main/.github/CONTRIBUTING.md) and [code of conduct](https://github.com/typefaceoff/typefaceoff/blob/main/.github/CODE_OF_CONDUCT.md) files.
 - Contributed to the project by initiating and contributing to various project issues and reviewing pull requests contributing to the project’s overall quality.
 
-### [Jasper lai](https://lai.nz)
+### [Jasper Lai](https://lai.nz)
 
 - Wrote out and elaborated on the [roadmap](https://github.com/typefaceoff/typefaceoff/blob/main/.github/ROADMAP.md), which previously existed more as a back-of-the-napkin list of bullet points.
 - Edited early drafts of—and wrote parts of—the [readme](https://github.com/typefaceoff/typefaceoff/blob/main/README.md) for improved clarity and cohesive voice.
