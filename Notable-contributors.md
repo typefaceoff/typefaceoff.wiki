@@ -39,6 +39,6 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 
 We welcome contributions from the community. If you’d like to contribute to this project, please follow our [contribution guidelines](https://github.com/typefaceoff/typefaceoff/blob/main/.github/CONTRIBUTING.md).
 
-If you have made a significant contribution to this project and would like to be added to the list of contributors, please submit a pull request or contact us.
+If you have made a significant contribution to this project and would like to be added to the list of contributors, please submit a pull request or contact us at [typefaceoff@gmail.com](mailto:typefaceoff@gmail.com).
 
 Thank you for your support!
