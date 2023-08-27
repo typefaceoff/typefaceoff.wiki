@@ -10,6 +10,8 @@ At this stage, design decisions can be discussed before any code is written. Out
 
 Our Figma design file is publicly viewable. If you would like to contribute to the design of Typefaceoff, welcome! Please send through a message at [typefaceoff@gmail.com](mailto:typefaceoff@gmail.com) and we can grant you editing privileges.
 
+<a href="https://www.figma.com/file/PMOAYOiY26RvNnN5GvEG0a/Typefaceoff?type=design&node-id=32%3A33&mode=design&t=8B870jx5MtVUMC2g-1" style="font-size:4rem">Big link to Figma design file.</a>
+
 ## Code
 
 Typefaceoff uses the [fork and pull model](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/about-collaborative-development-models) for accepting code contributions from the community. For contributors, the workflow for suggesting changes to Typefaceoff’s codebase looks something like this:
