@@ -22,6 +22,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 
 - Wrote out and elaborated on the [roadmap](https://github.com/typefaceoff/typefaceoff/blob/main/.github/ROADMAP.md), which previously existed more as a back-of-the-napkin list of bullet points.
 - Edited early drafts of—and wrote parts of—the [readme](https://github.com/typefaceoff/typefaceoff/blob/main/README.md) for improved clarity and cohesive voice.
+- Designed the initial proofing template, and refactored the component infrastructure to support implementation of the design.
 
 ### [Joao Madelino](https://github.com/joaomad247)
 
