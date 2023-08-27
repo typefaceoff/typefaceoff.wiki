@@ -9,8 +9,9 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 
 ### [Henry Wang](https://github.com/hwan513)
 
-- Describe the specific contribution made by this contributor.
-- Describe another contribution made by this contributor.
+- Contributed to the code base by creating the initial template used and for setting up all the initial dependencies.
+- Contributed to the the continuous integration environment of the codebase as well as reviewing pull requests.
+- Attempted to set up deployment to GitHub Pages.
 
 ### [Jace Ye](https://github.com/JC4github)
 
