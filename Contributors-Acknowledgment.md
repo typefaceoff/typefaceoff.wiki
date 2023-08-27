@@ -31,8 +31,9 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 
 ### [Trevor Po](https://github.com/tpo920)
 
+- Designed brand elements and hypothetical gui mockups for inspiration.
 - Contributed to the code base by improving the drop areas for uploading font files and fixing bugs.
-- Contributed to the project by initiating and contributing to various project issues and reviewing pull requests contributing to the project’s overall quality.
+- Contributed to the project by initiating and contributing to various project issues and reviewing pull requests.
 
 ## How to Contribute
 
