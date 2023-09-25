@@ -1,6 +1,6 @@
 Typefaceoff would not exist without the collective efforts of our contributors, who all volunteer their valuable time. Contributors make this project a success, and your contributions are greatly appreciated.
 
-## Contributors
+## Release 1 Contributors
 
 ### [Connor Stevens](https://github.com/cste303)
 
@@ -37,6 +37,24 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Designed brand elements and hypothetical gui mockups for inspiration.
 - Contributed to the code base by improving the drop areas for uploading font files and fixing bugs.
 - Contributed to the project by initiating and contributing to various project issues and reviewing pull requests.
+
+## Release 2 Contributors
+
+### [Jessica Lowe](https://github.com/jess-lowe)
+
+### [Samhar Aeron](https://github.com/GauriRaj)
+
+### [Matthew Stevens](https://github.com/mattysteves)
+
+### [Caleb Wei](https://github.com/calebWei)
+
+### [Michelle Wang](https://github.com/mwan391)
+
+### [Rebecca Hunt](https://github.com/rhun558)
+
+- Attempted issue #67. Left comments on what was tried.
+- Reviewed and pulled pull request #68.
+- Updated wiki to add new contributors.
 
 ## How to Contribute
 
