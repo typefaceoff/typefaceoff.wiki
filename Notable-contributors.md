@@ -41,10 +41,17 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 ## Release 2 Contributors
 
 ### [Jessica Lowe](https://github.com/jess-lowe)
+- Created issues for release 2.
+- Assisted in completing many issues, including researching useful sites.
+- Created feature to be able to edit the text used to display the fonts.
 
 ### [Samhar Aeron](https://github.com/GauriRaj)
+- Organized and added issues.
+- Fixed bug around the logo, pull request #71.
+- Made code reviews.
 
 ### [Matthew Stevens](https://github.com/mattysteves)
+- Added OpenType feature support.
 
 ### [Caleb Wei](https://github.com/calebWei)
 
@@ -53,7 +60,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 ### [Rebecca Hunt](https://github.com/rhun558)
 
 - Attempted issue #67. Left comments on what was tried.
-- Reviewed and pulled pull request #68.
+- Made code reviews and merged pull requests.
 - Updated wiki to add new contributors.
 
 ## How to Contribute
