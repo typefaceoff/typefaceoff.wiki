@@ -41,27 +41,39 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 ## Release 2 Contributors
 
 ### [Jessica Lowe](https://github.com/jess-lowe)
+
 - Created issues for release 2.
 - Assisted in completing many issues, including researching useful sites.
-- Created feature to be able to edit the text used to display the fonts.
+- Created feature to be able to edit the text used to display the fonts, and reset it back to the Alice In Wonderland text.
 
 ### [Samhar Aeron](https://github.com/GauriRaj)
+
 - Organized and added issues.
 - Fixed bug around the logo, pull request #71.
 - Made code reviews.
 
 ### [Matthew Stevens](https://github.com/mattysteves)
+
 - Added OpenType feature support.
+- Made code reviews and merged pull requests.
 
 ### [Caleb Wei](https://github.com/calebWei)
 
+- Created exporting the type specimen to PDF feature.
+- Created issues.
+- Made code reviews and merged pull requests.
+
 ### [Michelle Wang](https://github.com/mwan391)
 
-### [Rebecca Hunt](https://github.com/rhun558)
+- Attempted issue #67.
+- Created issues.
+- Refactored code.
 
+### [Rebecca Hunt](https://github.com/rhun558)
 - Attempted issue #67. Left comments on what was tried.
 - Made code reviews and merged pull requests.
 - Updated wiki to add new contributors.
+- //Updated README documentation to add in needed step to use the PDF tools. (uncomment if pull request success)
 
 ## How to Contribute
 
