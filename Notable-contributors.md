@@ -67,7 +67,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 
 - Attempted issue #67.
 - Created issues.
-- Refactored code.
+- Refactored code and provided justification in wiki.
 - Made code reviews and merged pull requests.
 
 ### [Rebecca Hunt](https://github.com/rhun558)
