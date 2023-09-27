@@ -46,11 +46,13 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Assisted in completing many issues, including researching useful sites.
 - Created feature to be able to edit the text used to display the fonts, and reset it back to the Alice In Wonderland text.
 - Did code reviews.
+- helped with pull request #99
 
 ### [Samhar Aeron](https://github.com/GauriRaj)
 
 - Organized and added issues.
 - Fixed bug around the logo, pull request #71.
+- Implemented enable/disable open type font features, pull request #99
 - Made code reviews.
 
 ### [Matthew Stevens](https://github.com/mattysteves)
@@ -61,6 +63,9 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 ### [Caleb Wei](https://github.com/calebWei)
 
 - Created exporting the type specimen to PDF feature.
+- fixed bugs
+- Implemented open type auto text fill button
+- helped with pull request #99
 - Created issues.
 - Made code reviews and merged pull requests.
 
