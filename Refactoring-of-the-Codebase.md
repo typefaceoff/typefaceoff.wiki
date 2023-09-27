@@ -32,7 +32,7 @@ const proofingText = `There was nothing very remarkable in that …`;
 To avoid duplicate code, it was decided to create a constants file at ‘constants/index.js.’ that will allow for constants to be imported and used in component files
 
 ```typescript
-export const proofingText = `There was nothing so very remarkable in that … ;
+export const proofingText = `There was nothing so very remarkable in that …`;
 ```
 
 Benefits include prevention of the code smell - hard-coded lengthy values that are spread across multiple files. Instead, developers can import these constants whenever needed and be rest assured that the value is consistent. It also reduces technical debt and promotes good coding practices, as values are organised in one location, making it easier to manage updates and changes to the codebase.
