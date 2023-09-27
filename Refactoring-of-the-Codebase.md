@@ -35,4 +35,12 @@ To avoid duplicate code, it was decided to create a constants file at ‘constan
 export const proofingText = `There was nothing so very remarkable in that …`;
 ```
 
+It was also found in the file ProofHalfWidthLine.tsx that there was a hardcoded constant:
+
+```typescript
+maxHeight: 100 * lineHeight,
+```
+
+To avoid hardcoded values, and to organise the code so that constants can be more easily found in case they need to be changed, the hardcoded constant was added to index.js and the use was updated where the hardcoded value was originally found.
+
 Benefits include prevention of the code smell - hard-coded lengthy values that are spread across multiple files. Instead, developers can import these constants whenever needed and be rest assured that the value is consistent. It also reduces technical debt and promotes good coding practices, as values are organised in one location, making it easier to manage updates and changes to the codebase.
