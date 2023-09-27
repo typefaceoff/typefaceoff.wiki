@@ -45,6 +45,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Created issues for release 2.
 - Assisted in completing many issues, including researching useful sites.
 - Created feature to be able to edit the text used to display the fonts, and reset it back to the Alice In Wonderland text.
+- Did code reviews.
 
 ### [Samhar Aeron](https://github.com/GauriRaj)
 
@@ -74,7 +75,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Attempted issue #67. Left comments on what was tried.
 - Made code reviews and merged pull requests.
 - Updated wiki to add new contributors.
-- //Updated README documentation to add in needed step to use the PDF tools. (uncomment if pull request success)
+- Updated roadmap for completion of release 2.
 
 ## How to Contribute
 
