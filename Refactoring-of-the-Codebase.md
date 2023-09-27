@@ -47,3 +47,12 @@ Benefits include prevention of the code smell - hard-coded lengthy values that a
 
 ## Merging functions
 Two functions setAliceText() and setProofText() serves two different buttons, which replaces all the text fields in FontPreview. These two functions share similar code, so we decided to merge them into one function and have the replacement text be passed to the function when the corresponding it clicked.
+```typescript
+  // Event handler to set a common text for all proof elements
+  const setCommonText = () => {
+    const all = document.getElementsByClassName('proof');
+    for (const elem of all) {
+      elem.textContent = proofingText;
+    }
+  };
+```
