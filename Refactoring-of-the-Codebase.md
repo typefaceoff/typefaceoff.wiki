@@ -44,3 +44,6 @@ maxHeight: 100 * lineHeight,
 To avoid hardcoded values, and to organise the code so that constants can be more easily found in case they need to be changed, the hardcoded constant was added to index.js and the use was updated where the hardcoded value was originally found.
 
 Benefits include prevention of the code smell - hard-coded lengthy values that are spread across multiple files. Instead, developers can import these constants whenever needed and be rest assured that the value is consistent. It also reduces technical debt and promotes good coding practices, as values are organised in one location, making it easier to manage updates and changes to the codebase.
+
+## Merging functions
+- Two functions setAliceText() and setProofText() serves two different buttons, which replaces all the text fields in FontPreview. These two functions share similar code, so we decided to merge them into one function and have the replacement text be passed to the function when the corresponding it clicked.
