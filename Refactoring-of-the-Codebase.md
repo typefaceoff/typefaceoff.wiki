@@ -56,3 +56,43 @@ Two functions setAliceText() and setProofText() serves two different buttons, wh
     }
   };
 ```
+
+## File structure
+To make it easier to find needed files, new folders were created to hold line formatting tsx files and proofing template tsx files.
+
+## Template file merging
+Previously created Article.tsx and FontPreview.tsx were very similar files, with duplicated code. Duplicated code should be reduced as much as possible as it makes the code base easier to expand and reduces the storage space taken up by the code. A new file was created, Template.tsx, which merged the two files. The only difference between the two files was the return statement inside of const Template. The following code was put in its place:
+```typescript
+  if (template == 'Article') {
+    return (
+      <section>
+        <style>{fontFace}</style>
+        <div style={fontStyles}>
+          <ArticleTextPlaceholders lineHeight={lineHeight} />
+        </div>
+      </section>
+    );
+  } else if (template == 'Poster') {
+    return (
+      <section>
+        <style>{fontFace}</style>
+        <div style={fontStyles}>
+          <PosterTextPlaceholders lineHeight={lineHeight} />
+        </div>
+      </section>
+    );
+  } else if (template == 'Template') {
+    return (
+      <section>
+        <style>{fontFace}</style>
+        <div style={fontStyles}>
+          <FontTextPlaceholders lineHeight={lineHeight} />
+        </div>
+      </section>
+    );
+  } else {
+    return <></>;
+  }
+```
+This used a newly added variable to facilitate the change, "template", which the options of being either 'Article', 'Poster' or 'Template'.
+Changes were made in App.tsx to facilitate this change as well, where the old files were originally used.
