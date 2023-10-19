@@ -84,7 +84,8 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Made code reviews and merged pull requests.
 - Updated wiki to add new contributors.
 - Updated roadmap for completion of release 2.
-- refactored code base
+- Refactored code base
+- Added poster template
 
 ## How to Contribute
 
