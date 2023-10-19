@@ -54,7 +54,9 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Organized and added issues.
 - Fixed bug around the logo, pull request #71.
 - Implemented enable/disable open type font features, pull request #99
-- Made code reviews.
+- Made code reviews and merged pull requests
+- Fixed open type font feature message output
+- Implemented Article template
 
 ### [Matthew Stevens](https://github.com/mattysteves)
 
