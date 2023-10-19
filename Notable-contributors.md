@@ -82,7 +82,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 ### [Rebecca Hunt](https://github.com/rhun558)
 - Attempted issue #67. Left comments on what was tried.
 - Made code reviews and merged pull requests.
-- Updated wiki to add new contributors.
+- Updated wiki.
 - Updated roadmap for completion of release 2.
 - Refactored code base
 - Added poster template
