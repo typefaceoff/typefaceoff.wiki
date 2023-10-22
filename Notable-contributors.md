@@ -61,6 +61,8 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Made code reviews and merged pull requests
 - Fixed open type font feature message output
 - Implemented Article template
+- Created Demo slides
+- Presented for demo
 
 ### [Matthew Stevens](https://github.com/mattysteves)
 
