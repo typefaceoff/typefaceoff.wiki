@@ -48,6 +48,10 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Did code reviews.
 - helped with pull request #99
 - refactored code base
+- Stylistic bug fixes (dropdown, typos, overflow issues)
+- Updated documentation
+- ASIE Elicitation issue. 
+- Presented for demo
 
 ### [Samhar Aeron](https://github.com/GauriRaj)
 
