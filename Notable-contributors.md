@@ -38,7 +38,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Contributed to the code base by improving the drop areas for uploading font files and fixing bugs.
 - Contributed to the project by initiating and contributing to various project issues and reviewing pull requests.
 
-## Release 2 Contributors
+## Release 2 & 3 Contributors
 
 ### [Jessica Lowe](https://github.com/jess-lowe)
 
@@ -76,8 +76,11 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 
 - Attempted issue #67.
 - Created issues.
-- Refactored code and provided justification in wiki.
+- Refactored code and provided justification in wiki. 
 - Made code reviews and merged pull requests.
+- Implemented dark mode and related bugs following feedback
+- Created App Store Inspired Elicitation - Timed/Animated Toggle (Issue #107)
+- Refactored style sheets
 
 ### [Rebecca Hunt](https://github.com/rhun558)
 - Attempted issue #67. Left comments on what was tried.
