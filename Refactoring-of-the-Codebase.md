@@ -96,3 +96,13 @@ Previously created Article.tsx and FontPreview.tsx were very similar files, with
 ```
 This used a newly added variable to facilitate the change, "template", which the options of being either 'Article', 'Poster' or 'Template'.
 Changes were made in App.tsx to facilitate this change as well, where the old files were originally used.
+
+## Moving code into index.css
+
+It was found that the same code (CSS variables) was used in style sheets `ProofCenteredLine.css`, `ProofFullWidthLine.css` & `ProofHalfWidthLine.css`
+
+This code was moved up into `index.css` where any stylesheet can then access the CSS variable (`--color-hover-highlight`) without need of duplicate code
+
+<img width="1111" alt="Screenshot 2023-10-22 at 14 18 06" src="https://github.com/typefaceoff/typefaceoff/assets/100731419/52f1d0a8-c6dd-4610-8978-695bd873b6a5">
+
+
