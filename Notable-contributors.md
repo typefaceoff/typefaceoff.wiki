@@ -68,6 +68,9 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 
 - Added OpenType feature support.
 - Made code reviews and merged pull requests.
+- Added Google fonts loading support and associated GUI.
+- Made bug issues.
+- Presented for demo.
 
 ### [Caleb Wei](https://github.com/calebWei)
 
