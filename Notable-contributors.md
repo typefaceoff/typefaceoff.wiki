@@ -89,6 +89,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Updated roadmap for completion of release 2.
 - Refactored code base
 - Added poster template
+- Created issues.
 
 ## How to Contribute
 
