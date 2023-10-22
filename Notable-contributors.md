@@ -87,6 +87,7 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - Implemented dark mode and related bugs following feedback
 - Created App Store Inspired Elicitation - Timed/Animated Toggle (Issue #107)
 - Refactored style sheets
+- Fixed bug pull request with article template
 
 ### [Rebecca Hunt](https://github.com/rhun558)
 - Attempted issue #67. Left comments on what was tried.
