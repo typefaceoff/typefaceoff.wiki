@@ -77,6 +77,8 @@ Typefaceoff would not exist without the collective efforts of our contributors, 
 - helped with pull request #99
 - Created issues.
 - Made code reviews and merged pull requests.
+- Setting up font template and adding heading template
+- UI responsiveness polish
 
 ### [Michelle Wang](https://github.com/mwan391)
 
